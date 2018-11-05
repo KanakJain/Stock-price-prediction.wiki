@@ -34,4 +34,13 @@ The stock prices of a company are dependent upon the revenue made by the company
 CONCLUSION: As the revenue increases each year, it is clearly visible that the stock prices of Microsoft will increase over every year.
 
 ***
+## III. Macro economic Factors
+Factors like GDP, inflation, interest rates of the US Federal Reserve and the value of the US Dollar also affect the price of a company’s stock.
+GDP and inflation are not of our much interest as they don’t change on a daily basis. The values of Euro to US Dollar the interest rates of US Federal reserves gave the following correlation with the closing price of Microsoft’s stock.
+As the interest rate gradually steps up, the cost incurred in the company also increases but more than the cost, the profit increases so the stock prices also creeps up.
+* **With Dollar v/s. Euro: 0.464088**
+* **With USFR interest rate: 0.451924  **                                                                                                                   [USFR: US Federal Reserve]
+
+
+***
 
