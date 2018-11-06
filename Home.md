@@ -1,4 +1,4 @@
-Welcome to the Stock-price-prediction wiki!
+# Stock-price-prediction!
 ***
 
 The Stock prices of a particular company/ corporation depend upon a lot of factors ranging from the company’s revenue, the companies with which this company has strong relations, to natural calamities which are not in our control. Though, we can predict the stock prices approximately by knowing the following factors:
@@ -40,7 +40,7 @@ Factors like GDP, inflation, interest rates of the US Federal Reserve and the va
 GDP and inflation are not of our much interest as they don’t change on a daily basis. The values of Euro to US Dollar the interest rates of US Federal reserves gave the following correlation with the closing price of Microsoft’s stock.
 As the interest rate gradually steps up, the cost incurred in the company also increases but more than the cost, the profit increases so the stock prices also creeps up.
 * **With Dollar v/s. Euro: 0.464088**
-* **With USFR interest rate: 0.451924 **
+* **With USFR interest rate: 0.451924**
 
 [USFR: US Federal Reserve]
 
