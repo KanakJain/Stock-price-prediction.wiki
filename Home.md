@@ -21,7 +21,7 @@ Microsoft's and the overall NASDAQ stock prices and volume data was taken from t
 
 ***
 ## II.  Financial status
-![Finance of the Company](https://drive.google.com/file/d/1uDe68Yx4FCMH5dpEYoitAsu125sw5RWr/view)
+![](https://github.com/KanakJain/Stock-price-prediction/blob/master/(62).png)
 The stock prices of a company are dependent upon the revenue made by the company in different quarters. If the revenue of the quarter is less than the predicted revenue then the stock prices decrease and if the revenue of the quarter is more than the predicted revenue, then the stock prices increase.
 
 **Microsoft annual revenue for 2018 was 10.36B, a 14.28% increase from 2017.**
@@ -31,6 +31,7 @@ The stock prices of a company are dependent upon the revenue made by the company
 **Microsoft annual revenue for 2016 was 1.154B, a 2.59% decline from 2015.**
 
 **Microsoft revenue for the quarter ending June 30, 2018 was 0.085B, a 17.5% increase year-over-year.**
+
 CONCLUSION: As the revenue increases each year, it is clearly visible that the stock prices of Microsoft will increase over every year.
 
 ***
@@ -39,8 +40,15 @@ Factors like GDP, inflation, interest rates of the US Federal Reserve and the va
 GDP and inflation are not of our much interest as they don’t change on a daily basis. The values of Euro to US Dollar the interest rates of US Federal reserves gave the following correlation with the closing price of Microsoft’s stock.
 As the interest rate gradually steps up, the cost incurred in the company also increases but more than the cost, the profit increases so the stock prices also creeps up.
 * **With Dollar v/s. Euro: 0.464088**
-* **With USFR interest rate: 0.451924  **                                                                                                                   [USFR: US Federal Reserve]
+* **With USFR interest rate: 0.451924 **
+
+[USFR: US Federal Reserve]
 
 
 ***
+# Modelling of a Deep learning algorithm
+ABOUT THE MODEL: The dataset consists of open, high, low prices and volume of Microsoft’s stock along with Closing price and volume of the NASDAQ stock, interest rate of the US Federal Union and the ratio of Euro to Dollar on a daily basis. The training data consisted of the previously stated values from 1 Jan 2016 to 29 Dec 2017 and the test set consisted of the data from 1 Jan 2018 to 29 Aug 2018.
+
+**The prediction was done in Python using Keras (Long Short Term Memory-LSTM). **
+**The error in prediction came out to be 6.860% when using 50 epochs.**
 
