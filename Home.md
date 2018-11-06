@@ -49,6 +49,7 @@ As the interest rate gradually steps up, the cost incurred in the company also i
 # Modelling of a Deep learning algorithm
 ABOUT THE MODEL: The dataset consists of open, high, low prices and volume of Microsoft’s stock along with Closing price and volume of the NASDAQ stock, interest rate of the US Federal Union and the ratio of Euro to Dollar on a daily basis. The training data consisted of the previously stated values from 1 Jan 2016 to 29 Dec 2017 and the test set consisted of the data from 1 Jan 2018 to 29 Aug 2018.
 
-**The prediction was done in Python using Keras (Long Short Term Memory-LSTM). **
+**The prediction was done in Python using Keras (Long Short Term Memory-LSTM).**
+
 **The error in prediction came out to be 6.860% when using 50 epochs.**
 
