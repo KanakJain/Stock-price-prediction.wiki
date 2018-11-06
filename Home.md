@@ -53,3 +53,6 @@ ABOUT THE MODEL: The dataset consists of open, high, low prices and volume of Mi
 
 **The error in prediction came out to be 6.860% when using 50 epochs.**
 
+### Sample Dataset:
+The dataset was made using a number of sources like NASDAQ’s official site for Microsoft’s stock data and NASDAQ daily data. US Federal interest were taken from the reserves website and Euro/Dollar ratio was taken from investing.com.
+
