@@ -17,6 +17,7 @@ Microsoft's and the overall NASDAQ stock prices and volume data was taken from t
 *  Close price of Microsoft and NASDAQ:            0.979480409
 *  Close price of Microsoft and Volume of Nasdaq: -0.01740863
 
+
 **Conclusion drawn**: With increase in closing price of NASDAQ and opening, highest, lowest price of Microsoft, the closing price of Microsoft will increase.
 
 ***
@@ -54,5 +55,6 @@ ABOUT THE MODEL: The dataset consists of open, high, low prices and volume of Mi
 **The error in prediction came out to be 6.860% when using 50 epochs.**
 
 ### Sample Dataset:
-The dataset was made using a number of sources like NASDAQ’s official site for Microsoft’s stock data and NASDAQ daily data. US Federal interest were taken from the reserves website and Euro/Dollar ratio was taken from investing.com.
+The dataset was made using a number of sources like NASDAQ’s official site for Microsoft’s stock data and NASDAQ daily data. US Federal interest was taken from the reserves website and Euro/Dollar ratio was taken from investing.com.
+![](https://github.com/KanakJain/Stock-price-prediction/blob/master/Screenshot%20(76).png)
 
